@@ -6,6 +6,10 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#42](https://github.com/buluma/ansible-role-thunderbird/pull/42) ([buluma](https://github.com/buluma))
+- Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#40](https://github.com/buluma/ansible-role-thunderbird/pull/40) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#39](https://github.com/buluma/ansible-role-thunderbird/pull/39) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#38](https://github.com/buluma/ansible-role-thunderbird/pull/38) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#37](https://github.com/buluma/ansible-role-thunderbird/pull/37) ([buluma](https://github.com/buluma))
 
 ## [26.11.0](https://github.com/buluma/ansible-role-thunderbird/tree/26.11.0) (2026-11-22)
